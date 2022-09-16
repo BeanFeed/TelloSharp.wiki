@@ -17,3 +17,4 @@ Code Example:
 	    }
 	}
 
+GetVideoImage Returns byte[] encoded in h264
